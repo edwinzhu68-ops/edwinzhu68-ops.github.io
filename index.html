@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purple Mansion Games</title>
+<meta name="description" content="Purple Mansion Games is an indie studio making idle and strategy games for PC, plus visual effects for Unity.">
+<meta property="og:title" content="Purple Mansion Games">
+<meta property="og:description" content="Idle and strategy games for PC, plus visual effects for Unity.">
+<meta property="og:image" content="img/avatar.jpg">
+<link rel="icon" href="img/avatar.jpg">
+<style>
+:root { --bg:#120f1f; --panel:#1c1730; --line:#352c56; --text:#efeaf9; --soft:#b9b0d0; --gold:#f0c46c; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif; }
+main, header, footer { max-width:1040px; margin:0 auto; padding:0 20px; }
+header { display:flex; align-items:center; gap:28px; padding-top:64px; padding-bottom:48px; }
+header img { width:128px; height:128px; border-radius:20px; flex:none; }
+h1 { margin:0 0 6px; font-size:clamp(30px,5vw,44px); line-height:1.15; }
+h2 { margin:0 0 20px; font-size:26px; }
+h3 { margin:0; font-size:22px; }
+p { margin:0; color:var(--soft); }
+section { margin-bottom:64px; }
+.game { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-bottom:24px; }
+.game > img { display:block; width:100%; aspect-ratio:1600/517; object-fit:cover; }
+.body { padding:20px 24px 24px; }
+.top { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 14px; margin-bottom:8px; }
+.state { color:var(--gold); font-size:15px; }
+.btn { display:inline-block; margin-top:16px; padding:9px 18px; border-radius:8px; background:var(--gold); color:#221a08; font-weight:600; text-decoration:none; }
+.btn:hover, .btn:focus-visible { background:#ffdc92; }
+.vfx { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:20px; }
+.vfx img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:10px; border:1px solid var(--line); }
+footer { padding-top:24px; padding-bottom:48px; border-top:1px solid var(--line); color:var(--soft); font-size:15px; }
+a { color:var(--gold); }
+@media (max-width:640px) {
+  header { flex-direction:column; align-items:flex-start; gap:18px; padding-top:36px; padding-bottom:32px; }
+  header img { width:96px; height:96px; }
+  .vfx { grid-template-columns:repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/avatar.jpg" alt="Purple Mansion Games logo" width="128" height="128">
+  <div>
+    <h1>Purple Mansion Games</h1>
+    <p>An indie studio making idle and strategy games for PC.</p>
+  </div>
+</header>
+<main>
+<section>
+  <h2>Games</h2>
+  <article class="game">
+    <img src="img/cultivation-legend.jpg" alt="Cultivation Legend key art">
+    <div class="body">
+      <div class="top"><h3>Cultivation Legend</h3><span class="state">Early Access on Steam</span></div>
+      <p>Start as a mortal and idle your way to Dao Ancestor. Five cultivators fight on their own from a corner of your desktop. Buy it once: no microtransactions, no ads.</p>
+      <a class="btn" href="https://store.steampowered.com/app/4618670/">View on Steam</a>
+    </div>
+  </article>
+  <article class="game">
+    <img src="img/idle-dungeon-survivors.jpg" alt="Idle Dungeon Survivors key art">
+    <div class="body">
+      <div class="top"><h3>Idle Dungeon Survivors: ARPG</h3><span class="state">Coming soon</span></div>
+      <p>A dark fantasy ARPG where your party grows stronger while you idle. Want deeper floors and tougher bosses? Step in, dodge, cast and slay.</p>
+      <a class="btn" href="https://store.steampowered.com/app/5806530/">Wishlist on Steam</a>
+    </div>
+  </article>
+  <article class="game">
+    <img src="img/rise-of-the-guild.jpg" alt="Rise of the Guild key art">
+    <div class="body">
+      <div class="top"><h3>Rise of the Guild: Fantasy City Builder</h3><span class="state">Coming soon</span></div>
+      <p>Turn a ruined guild hall into a fantasy city of a thousand rooftops, then march your own workers out in formations of hundreds, or stay home and build in peace.</p>
+      <a class="btn" href="https://store.steampowered.com/app/5826320/">Wishlist on Steam</a>
+    </div>
+  </article>
+  <article class="game">
+    <img src="img/spell-loaded.jpg" alt="Spell Loaded key art">
+    <div class="body">
+      <div class="top"><h3>Spell Loaded</h3><span class="state">In development</span></div>
+      <p>Defend humanity's last city in this dark fantasy roguelite. Turn a single shot into a barrage of ricochets, mix frost with fire and lightning, and bring your spoils home to forge your next build.</p>
+    </div>
+  </article>
+  <article class="game">
+    <img src="img/three-kingdoms.jpg" alt="Three Kingdoms strategy game key art">
+    <div class="body">
+      <div class="top"><h3 lang="zh-Hans">三国虎符传</h3><span class="state">In development</span></div>
+      <p>A single-player Three Kingdoms strategy game. Rule cities, recruit officers and march to war, with up to two thousand individual soldiers on one battlefield.</p>
+    </div>
+  </article>
+</section>
+<section>
+  <h2>Visual effects for Unity</h2>
+  <p>Slashes, elements, shields, hits and Eastern magic, first built for our own games. We are preparing them as a pack for the Unity Asset Store.</p>
+  <div class="vfx">
+    <img src="img/vfx-1.jpg" alt="Golden bagua circle effect">
+    <img src="img/vfx-2.jpg" alt="Ice crystal effect">
+    <img src="img/vfx-3.jpg" alt="Ring of fire effect">
+    <img src="img/vfx-4.jpg" alt="Purple spin slash effect">
+    <img src="img/vfx-5.jpg" alt="Poison burst effect">
+    <img src="img/vfx-6.jpg" alt="Rain of swords effect">
+    <img src="img/vfx-7.jpg" alt="Fireball effect">
+    <img src="img/vfx-8.jpg" alt="Red whirl slash effect">
+  </div>
+</section>
+</main>
+<footer>
+  <p>Questions or bug reports? <a href="https://discord.gg/uuZVfX8cFM">Join our Discord</a>. You can also follow us on <a href="https://store.steampowered.com/curator/46880032">Steam</a>.</p>
+</footer>
+</body>
+</html>
